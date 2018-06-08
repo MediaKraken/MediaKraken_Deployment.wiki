@@ -22,4 +22,5 @@ Client Remote Control<BR>
 == Development ==
 [[Build]]<BR>
 [[Debugging]] - Uses the ELK stack along with PgAdmin4 and rabbitMQ web interfaces.<BR>
+[[Jenkins]] - Helps with continuous delivery testing and development.<BR>
 [[Staging]]<BR>
