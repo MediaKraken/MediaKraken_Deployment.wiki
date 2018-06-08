@@ -4,15 +4,8 @@
 *[[ComposeMediaKrakenBaseNodeFFMPEG]] - Base ffmpeg with NODE server
 *[[ComposeMediaKrakenBroadcast]] - Broadcasts discovery for clients to find MediaKraken Server
 *[[ComposeMediaKrakenDatabase]] - PostgreSQL database server
-
 *[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
-
-
-*ComposeMediaKrakenRedis - Used for user/password in the webserver Flask application
-**    Stores the user/password for the webserver Flask application.
-**    alpine:3.7
-***    REDIS_VERSION 4.0.9
-**    image: mediakraken/mkredis
+*[[ComposeMediaKrakenRedis]] - Used for user/password in the webserver Flask application
 
 *dpage/pgadmin4 - PGAdmin4 for PostgreSQL
 **    Provides the webgui for PostgreSQL.
