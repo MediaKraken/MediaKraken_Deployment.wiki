@@ -19,7 +19,7 @@ Client Remote Control - Touchscreen remote control for the "thin" client.<BR>
 == Application Use ==
 [[Client]] - Normal home theater client.<BR>
 [[HTPC/Client]] - Dedicated home theater client. This is the minimal install.<BR>
-[[Webserver]] - Web interface to the server application<BR>
+[[Webserver]] - Web client interface and allows setup/maintenance of the server application.<BR>
 
 == Development ==
 [[Build]]<BR>
