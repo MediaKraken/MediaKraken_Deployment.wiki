@@ -1,0 +1,9 @@
+*    mediakraken/mkbase37
+*    image: mediakraken/mkhardware
+**        arduino-python - Serial bridge for communicating with Arduino microcontroller boards
+**        onkyo-eiscp - Control Onkyo A/V receivers over the network.
+**        phue - Library for the Philips Hue system. Control lightbulbs.
+**        pika - Interface to RabbitMQ.
+**        pingo - Generic API for controlling boards with programmable IO pins.
+**        python-nest - Python API and command line tool for talking to the Nest Thermostat
+**        rxv - Automation Library for Yamaha equipment.
