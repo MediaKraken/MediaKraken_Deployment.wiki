@@ -8,6 +8,7 @@
 *[[ComposeMediaKrakenELK]] - Debugging stack (Optional)
 *[[ComposeMediaKrakenHardware]] - Control hardware SBC, IR, LCD, audio/video devices, etc
 *[[ComposeMediaKrakenMumble]] - Voice chat via Mumble (Optional)
+*[[ComposeMediaKrakenMusicBrainz]] - Musicbrainz server (Optional)
 *[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
 *[[ComposeMediaKrakenRedis]] - Used for user/password in the webserver Flask application
 *[[ComposeMediaKrakenTeamspeak]] - Voice chat via Teamspeak (Optional)
