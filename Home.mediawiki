@@ -1,0 +1,9 @@
+Welcome to the MediaKraken wiki!
+
+== Installation ==
+
+== Application Use ==
+[HTPC] - Dedicated home theater<BR>
+[Webserver] - Web interface to the server application
+
+== Development ==
