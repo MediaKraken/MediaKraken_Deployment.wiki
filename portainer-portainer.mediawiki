@@ -1,0 +1,3 @@
+*    Provides a webgui for monitoring of Docker and Docker Swarm.
+*    OPTIONAL
+*    https://hub.docker.com/r/portainer/portainer/
