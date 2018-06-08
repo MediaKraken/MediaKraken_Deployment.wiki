@@ -1,0 +1,4 @@
+*    Container that runs the Teamspeak chat server
+*    alpine:latest
+**    TS3_VERSION=3.0.13.8
+*    image: mediakraken/mkteamspeak
