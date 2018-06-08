@@ -6,6 +6,7 @@
 *[[ComposeMediaKrakenDatabase]] - PostgreSQL database server
 *[[ComposeMediaKrakenELK]] - Debugging stack (Optional)
 *[[ComposeMediaKrakenHardware]] - Control hardware SBC, IR, LCD, audio/video devices, etc
+*[[ComposeMediaKrakenMumble]] - Voice chat via Mumble (Optional)
 *[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
 *[[ComposeMediaKrakenRedis]] - Used for user/password in the webserver Flask application
 *[[dpage/pgadmin4]] - PGAdmin4 for PostgreSQL
