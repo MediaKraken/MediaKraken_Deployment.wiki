@@ -11,6 +11,8 @@ Client<BR>
 **[[x86/x64]]
 **[[Raspberry PI]]
 **[[Raspberry PI 2/3]]
+Client Remote Control<BR>
+*[[Raspberry PI 2/3]]
 [[Server Suite]] - This runs the central server application in Docker.<BR>
 
 == Application Use ==
