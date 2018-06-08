@@ -1,0 +1,7 @@
+*    When run it will scan the HOST network for HDHomerun, Chromecast and Roku devices.
+*    It will then write a file for the server to pikcup as it's on HOST network I can't use Twisted, Rabbit, etc.
+*    mediakraken/mkbase37
+**    Uses hdhomerun-config and python hdhomerun
+**    TODO: just install the alpine package and remove the hdhomerun libs
+***    Can't combine with mkhardware as needs HOST network to scan for devices.
+*    image: mediakraken/mkdevicescan
