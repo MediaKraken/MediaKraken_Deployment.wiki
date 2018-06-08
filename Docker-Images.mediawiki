@@ -39,6 +39,29 @@
 ***        TODO: drop --with-openssl as it'll be docker network encryped
 **    image: mediakraken/mkdatabase
 
+*ComposeMediaKrakenRabbitMQ - Used for backend messaging for application suite
+**    Messaging system that provides intercontainer communication without using Twisted.
+**    Also provides specific queues for each type of request.
+**    alpine:3.7
+***    RABBITMQ_VERSION 3.7.4
+**    image: mediakraken/mkrabbitmq
+
+*ComposeMediaKrakenRedis - Used for user/password in the webserver Flask application
+**    Stores the user/password for the webserver Flask application.
+**    alpine:3.7
+***    REDIS_VERSION 4.0.9
+**    image: mediakraken/mkredis
+
+*dpage/pgadmin4 - PGAdmin4 for PostgreSQL
+**    Provides the webgui for PostgreSQL.
+**    OPTIONAL
+**    https://hub.docker.com/r/dpage/pgadmin4/
+
+*portainer/portainer - Docker monitor
+**    Provides a webgui for monitoring of Docker and Docker Swarm.
+**    OPTIONAL
+**    https://hub.docker.com/r/portainer/portainer/
+
 == Retired ==
 *ComposeMediaKrakenBase34 - Base OS
 **Alpine 3.4
