@@ -15,13 +15,6 @@
 *[[ComposeMediaKrakenBase35]] - Base OS
 *[[ComposeMediaKrakenBase35Py3]] - Base OS
 *[[ComposeMediaKrakenBase36]] - Base OS
-**Alpine 3.6
-**Python 2.x
-**PIP
-**creates /mediakraken/
-**image: mediakraken/mkbase36
-***elasticsearch - ELK logging
-
 *[[ComposeMediaKrakenBase36Py3]] - Base OS
 **Alpine 3.6
 **Python 3.x
