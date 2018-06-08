@@ -2,4 +2,4 @@
 == Linux ==
 *Download the [https://github.com/MediaKraken/MediaKraken_Deployment/raw/master/docker/mediakraken.tar tarball] of scripts and place wherever you wish on your server. 
 *Untar the files
-*./mediakraken_update.sh
+*Run ./mediakraken_update.sh which will download all the latest Docker containers and starts the application suite.
