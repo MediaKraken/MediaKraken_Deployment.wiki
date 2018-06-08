@@ -7,7 +7,10 @@ Client<BR>
 *[[Linux]]<BR>
 *[[MacOS]]<BR>
 *[[Windows]]<BR>
-[[HTPC Dedicated Client]] - Install on machine via USB stick. Installs minimal OS and drivers.<BR>
+*HTPC Dedicated Client - Install on machine via USB stick. Installs minimal OS and drivers.<BR>
+**[[x86/x64]]
+**[[Raspberry PI]]
+**[[Raspberry PI 2/3]]
 [[Server Suite]] - This runs the central server application in Docker.<BR>
 
 == Application Use ==
