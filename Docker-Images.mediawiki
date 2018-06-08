@@ -6,11 +6,7 @@
 *[[ComposeMediaKrakenDatabase]] - PostgreSQL database server
 *[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
 *[[ComposeMediaKrakenRedis]] - Used for user/password in the webserver Flask application
-
-*dpage/pgadmin4 - PGAdmin4 for PostgreSQL
-**    Provides the webgui for PostgreSQL.
-**    OPTIONAL
-**    https://hub.docker.com/r/dpage/pgadmin4/
+*[[dpage/pgadmin4]] - PGAdmin4 for PostgreSQL
 
 *portainer/portainer - Docker monitor
 **    Provides a webgui for monitoring of Docker and Docker Swarm.
