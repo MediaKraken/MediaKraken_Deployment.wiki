@@ -7,3 +7,6 @@ MediaKraken uses ElasticSearch/LogStash/Kibana for most of it's debugging tracki
 ***sysctl -w vm.max_map_count=262144
 **Debian Linux
 ***sysctl -w vm.max_map_count=262144
+
+== Viewing debug data ==
+*Visit https://{{host}}:5601
