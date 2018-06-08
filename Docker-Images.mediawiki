@@ -9,6 +9,7 @@
 *[[ComposeMediaKrakenMumble]] - Voice chat via Mumble (Optional)
 *[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
 *[[ComposeMediaKrakenRedis]] - Used for user/password in the webserver Flask application
+*[[ComposeMediaKrakenTeamspeak]] - Voice chat via Teamspeak (Optional)
 *[[dpage/pgadmin4]] - PGAdmin4 for PostgreSQL
 *[[portainer/portainer]] - Docker monitor
 
