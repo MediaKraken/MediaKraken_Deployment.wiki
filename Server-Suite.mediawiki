@@ -7,6 +7,7 @@
 ***Built-In (recommended)
 ****Change DBPASS to preferred password. A bunch of random junk is good and secure.
 ***Standalone server
+****pg_trgm plugin MUST be enabled.
 ****Change DBHOST to preferred host.
 ****Change DBDATABASE to preferred database name.
 ****Change DBUSER to preferred user.
