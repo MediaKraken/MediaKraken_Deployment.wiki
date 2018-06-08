@@ -3,12 +3,7 @@
 
 *[[ComposeMediaKrakenBaseFFMPEG]] - Base ffmpeg and ffprobe
 
-*ComposeMediaKrakenBaseNodeFFMPEG - Base ffmpeg with NODE server
-**    Adds NODE to the base ffmpeg and ffprobe.
-***        NODE is used by castnow
-**    mediakraken/mkbaseffmpeg:latest
-***        NODE_VERSION 10.1.0
-**    image: mediakraken/mkbasenodeffmpeg
+*[[ComposeMediaKrakenBaseNodeFFMPEG]] - Base ffmpeg with NODE server
 
 *ComposeMediaKrakenBroadcast - Broadcasts discovery for clients to find MediaKraken Server
 **    Standard port 9101 discovery returning the ip/port of the MediaKraken Server
