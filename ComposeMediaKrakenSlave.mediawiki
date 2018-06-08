@@ -1,0 +1,9 @@
+*    mediakraken/mkbasenodeffmpeg:latest
+*    image: mediakraken/mkslave
+**        docker - Interface to Docker and it's socket.  To get usage, HOST ip, port, etc.
+**        elasticsearch - Logging purposes.  Import here since it's not a defualt in my ffmpeg images.
+**        pika - Interface to RabbitMQ.  Used for launching metadata batch updates from "Cron".
+**        pyopenssl
+**        service_identity
+**        setuptools
+**        streamlink - CLI for extracting streams from various websites
