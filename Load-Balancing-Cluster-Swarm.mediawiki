@@ -1,4 +1,5 @@
-*The following ports must be opened between nodes of the cluster/swarm:
+== Ports ==
+*The following ports must be opened <b>between</b> nodes of the cluster/swarm:
 **2377 (TCP) - Cluster management
 **7946 (TCP and UDP) - Nodes communication
 **4789 (UDP) - Overlay network traffic
