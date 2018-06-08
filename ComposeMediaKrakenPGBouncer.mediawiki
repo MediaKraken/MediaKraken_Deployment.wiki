@@ -1,0 +1,5 @@
+*    Connection pooler for PostgreSQL.
+*    https://github.com/brainsam/pgbouncer
+*    alpine:3.7
+**    TODO: grab new version since multibuild, so, should be smaller
+*    image: mediakraken/mkpgbounce
