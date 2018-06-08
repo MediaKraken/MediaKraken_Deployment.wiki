@@ -4,6 +4,7 @@
 *[[ComposeMediaKrakenBaseNodeFFMPEG]] - Base ffmpeg with NODE server
 *[[ComposeMediaKrakenBroadcast]] - Broadcasts discovery for clients to find MediaKraken Server
 *[[ComposeMediaKrakenDatabase]] - PostgreSQL database server
+*[[ComposeMediaKrakenDevicescan]] - Scans for HDHomerun, Chromecast and Roku
 *[[ComposeMediaKrakenELK]] - Debugging stack (Optional)
 *[[ComposeMediaKrakenHardware]] - Control hardware SBC, IR, LCD, audio/video devices, etc
 *[[ComposeMediaKrakenMumble]] - Voice chat via Mumble (Optional)
