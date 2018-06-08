@@ -21,4 +21,5 @@ Client Remote Control<BR>
 
 == Development ==
 [[Build]]<BR>
+[[Debugging]]<BR>
 [[Staging]]<BR>
