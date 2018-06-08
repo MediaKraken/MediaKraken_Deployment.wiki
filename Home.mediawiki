@@ -21,5 +21,5 @@ Client Remote Control<BR>
 
 == Development ==
 [[Build]]<BR>
-[[Debugging]] - Uses the ELK stack.<BR>
+[[Debugging]] - Uses the ELK stack along with PgAdmin4 and rabbitMQ web interfaces.<BR>
 [[Staging]]<BR>
