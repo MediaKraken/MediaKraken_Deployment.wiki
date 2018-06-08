@@ -13,4 +13,4 @@
 ****Change DBUSER to preferred user.
 ****Change DBPASS to preferred password. A bunch of random junk is good and secure.
 *If mutiple IP's on host machine, set SWARMIP to preferred IP to bind to.
-*Run ./mediakraken_update.sh which will download all the latest Docker containers and starts the application suite.
+*Run ./mediakraken_update.sh which will download all the latest Docker containers and will then start the application suite.
