@@ -17,7 +17,7 @@ Client Remote Control - Touchscreen remote control for the "thin" client.<BR>
 [[Load Balancing/Cluster/Swarm]] - OPTIONAL! Setup of multiple servers to handle larger transcoding loads.
 
 == Application Use ==
-[[Client]] - Normal home theater client.
+[[Client]] - Normal home theater client.<BR>
 [[HTPC/Client]] - Dedicated home theater client. This is the minimal install.<BR>
 [[Webserver]] - Web interface to the server application<BR>
 
