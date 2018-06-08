@@ -5,6 +5,7 @@
 *[[ComposeMediaKrakenBroadcast]] - Broadcasts discovery for clients to find MediaKraken Server
 *[[ComposeMediaKrakenDatabase]] - PostgreSQL database server
 *[[ComposeMediaKrakenELK]] - Debugging stack (Optional)
+*[[ComposeMediaKrakenHardware]] - Control hardware SBC, IR, LCD, audio/video devices, etc
 *[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
 *[[ComposeMediaKrakenRedis]] - Used for user/password in the webserver Flask application
 *[[dpage/pgadmin4]] - PGAdmin4 for PostgreSQL
