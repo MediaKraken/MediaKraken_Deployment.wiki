@@ -1,13 +1,13 @@
 Welcome to the MediaKraken wiki!  To use this application one must be running Docker.  If you wish to have load balancing across multiple servers, simply setup Docker Swarm.
 
 == Installation ==
-Client - This is provided in a few different version. The normal fat client and a "thin" client running minimal code and controlled via the Client Remote Control linked below.<BR>
+Client - This is provided in a few different versions. The normal fat client and a "thin" client running minimal code and controlled via the Client Remote Control linked below.<BR>
 *[[Android]]<BR>
 *[[iOS]]<BR>
 *[[Linux]]<BR>
 *[[MacOS]]<BR>
 *[[Windows]]<BR>
-*HTPC Dedicated Client - Install on machine via USB stick. Installs minimal OS and drivers.<BR>
+*HTPC Dedicated Client - Install on machine via USB stick. Installs minimal Linux OS and drivers.<BR>
 **[[x86/x64]]
 **[[Raspberry PI]]
 **[[Raspberry PI 2/3]]
@@ -17,11 +17,12 @@ Client Remote Control - Touchscreen remote control for the "thin" client.<BR>
 [[Load Balancing/Cluster/Swarm]] - OPTIONAL! Setup of multiple servers to handle larger transcoding loads.
 
 == Application Use ==
-[[HTPC/Client]] - Dedicated home theater<BR>
+[[Client]] - Normal home theater client.
+[[HTPC/Client]] - Dedicated home theater client. This is the minimal install.<BR>
 [[Webserver]] - Web interface to the server application<BR>
 
 == Development ==
 [[Build]]<BR>
 [[Debugging]] - Uses the ELK stack along with PgAdmin4 and rabbitMQ web interfaces.<BR>
 [[Jenkins]] - Helps with continuous delivery testing and development.<BR>
-[[Staging]]<BR>
+[[Staging]] - Deploy to Docker Hub.<BR>
