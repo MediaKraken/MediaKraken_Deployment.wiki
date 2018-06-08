@@ -7,12 +7,18 @@
 *[[ComposeMediaKrakenDevicescan]] - Scans for HDHomerun, Chromecast and Roku
 *[[ComposeMediaKrakenELK]] - Debugging stack (Optional)
 *[[ComposeMediaKrakenHardware]] - Control hardware SBC, IR, LCD, audio/video devices, etc
+*[[ComposeMediaKrakenMetadata]] - Downloads all metadata via limiters to metadata providers
 *[[ComposeMediaKrakenMumble]] - Voice chat via Mumble (Optional)
 *[[ComposeMediaKrakenMusicBrainz]] - Musicbrainz server (Optional)
+*[[ComposeMediaKrakenNginx]] - SSL Proxy and block ips
+*[[ComposeMediaKrakenPGBouncer]] - Connection pooler for PostgreSQL
 *[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
 *[[ComposeMediaKrakenRedis]] - Used for user/password in the webserver Flask application
+*[[ComposeMediaKrakenServer]] - Main server application
+*[[ComposeMediaKrakenSlave]] - Main slave application
 *[[ComposeMediaKrakenTeamspeak]] - Voice chat via Teamspeak (Optional)
 *[[ComposeMediaKrakenTransmission]] - Runs transmission daemon for torrent. (Optional)
+*[[ComposeMediaKrakenWebServer]] - Main web application
 *[[dpage/pgadmin4]] - PGAdmin4 for PostgreSQL (Optional)
 *[[portainer/portainer]] - Docker monitor (Optional)
 
