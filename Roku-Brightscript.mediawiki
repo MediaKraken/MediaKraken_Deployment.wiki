@@ -1,0 +1,8 @@
+*Install Visual Studio Code
+*install brightscript plugin
+
+== Documentation ==
+*SDK
+**https://sdkdocs.roku.com/display/sdkdoc/Roku+SDK+Documentation
+*Shows all the models and their specifications
+**https://sdkdocs.roku.com/display/sdkdoc/The+Roku+Channel+Developer+Program
