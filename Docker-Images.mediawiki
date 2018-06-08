@@ -4,6 +4,7 @@
 *[[ComposeMediaKrakenBaseNodeFFMPEG]] - Base ffmpeg with NODE server
 *[[ComposeMediaKrakenBroadcast]] - Broadcasts discovery for clients to find MediaKraken Server
 *[[ComposeMediaKrakenDatabase]] - PostgreSQL database server
+*[[ComposeMediaKrakenELK]] - Debugging stack (Optional)
 *[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
 *[[ComposeMediaKrakenRedis]] - Used for user/password in the webserver Flask application
 *[[dpage/pgadmin4]] - PGAdmin4 for PostgreSQL
