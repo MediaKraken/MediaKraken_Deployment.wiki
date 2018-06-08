@@ -1,7 +1,7 @@
 Welcome to the MediaKraken wiki!  To use this application one must be running Docker.  If you wish to have load balancing across multiple servers, simply setup Docker Swarm.
 
 == Installation ==
-Client - This is provided in a few different version. The normal fat client and a "thin" client running minimal code and controller via the Client Remote Control linked below.<BR>
+Client - This is provided in a few different version. The normal fat client and a "thin" client running minimal code and controlled via the Client Remote Control linked below.<BR>
 *[[Android]]<BR>
 *[[iOS]]<BR>
 *[[Linux]]<BR>
