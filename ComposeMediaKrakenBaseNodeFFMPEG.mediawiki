@@ -1,0 +1,5 @@
+*    Adds NODE to the base ffmpeg and ffprobe.
+**        NODE is used by castnow
+*    mediakraken/mkbaseffmpeg:latest
+**        NODE_VERSION 10.1.0
+*    image: mediakraken/mkbasenodeffmpeg
