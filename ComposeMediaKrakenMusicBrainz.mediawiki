@@ -1,0 +1,5 @@
+*    Hosts a MusicBrainz server to provide metadata for music.
+*    User must provide their own API key for this to work.
+*    lsiobase/alpine:3.6
+**    BRAINZ_VER="v-2018-05-09"
+*    image: mediakraken/mkmusicbrainz
