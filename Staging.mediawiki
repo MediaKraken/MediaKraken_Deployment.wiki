@@ -1,6 +1,6 @@
 == Linux ==
 *Enter MediaKraken_Deployment/docker/alpine directory
-**Tag for latest branch. will tag all newly built images to production tags.
+**Tag for latest branch. Will tag all newly built images to production tags.
 ***./tag_rename_images.sh
-** Push all images to docker hub
+** Push all images to docker hub that have production tags.  IE. mediakrakan/mk*
 ***./images_push_to_hub.sh
