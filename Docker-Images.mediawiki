@@ -1,20 +1,12 @@
 == In use ==
 *[[ComposeMediaKrakenBase37]] - Base OS
-
 *[[ComposeMediaKrakenBaseFFMPEG]] - Base ffmpeg and ffprobe
-
 *[[ComposeMediaKrakenBaseNodeFFMPEG]] - Base ffmpeg with NODE server
-
 *[[ComposeMediaKrakenBroadcast]] - Broadcasts discovery for clients to find MediaKraken Server
-
 *[[ComposeMediaKrakenDatabase]] - PostgreSQL database server
 
-*ComposeMediaKrakenRabbitMQ - Used for backend messaging for application suite
-**    Messaging system that provides intercontainer communication without using Twisted.
-**    Also provides specific queues for each type of request.
-**    alpine:3.7
-***    RABBITMQ_VERSION 3.7.4
-**    image: mediakraken/mkrabbitmq
+*[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
+
 
 *ComposeMediaKrakenRedis - Used for user/password in the webserver Flask application
 **    Stores the user/password for the webserver Flask application.
