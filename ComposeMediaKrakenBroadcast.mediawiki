@@ -1,0 +1,4 @@
+*    Standard port 9101 discovery returning the ip/port of the MediaKraken Server
+*    mediakraken/mkbase37
+*    image: mediakraken/mkbroadcast
+**        docker - Pull host IP for where the server is run to return to clients
