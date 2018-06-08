@@ -1,6 +1,6 @@
 Welcome to the MediaKraken wiki!  To use this application one must be running Docker.  If you wish to have load balancing across multiple servers, simply setup Docker Swarm.
 
-== Installation ==
+== Client Installation ==
 Client - This is provided in a few different versions. The normal fat client and a "thin" client running minimal code and controlled via the Client Remote Control linked below.<BR>
 *[[Android]]<BR>
 *[[iOS]]<BR>
@@ -15,6 +15,8 @@ Client - This is provided in a few different versions. The normal fat client and
 **[[Raspberry PI 2/3]]
 Client Remote Control - Touchscreen remote control for the "thin" client.<BR>
 *[[Raspberry PI 2/3]]
+
+== Server Installation ==
 [[Server Suite]] - This runs the central server application in Docker.<BR>
 [[Load Balancing/Cluster/Swarm]] - OPTIONAL! Setup of multiple servers to handle larger transcoding loads.
 
