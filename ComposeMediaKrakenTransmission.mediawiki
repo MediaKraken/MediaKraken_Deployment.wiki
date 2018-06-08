@@ -1,0 +1,4 @@
+*    Runs the transmission server that's accessed via it's api.
+*    alpine:latest
+**    transmission
+*    image: mediakraken/mktransmission
