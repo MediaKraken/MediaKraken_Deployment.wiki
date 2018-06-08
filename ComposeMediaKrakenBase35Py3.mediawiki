@@ -1,0 +1,6 @@
+*Alpine 3.5
+*Python 3.x
+*PIP3
+*creates /mediakraken/
+*image: mediakraken/mkbase35py3
+**elasticsearch - ELK logging
