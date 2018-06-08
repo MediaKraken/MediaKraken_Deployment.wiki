@@ -1,0 +1,6 @@
+*    Standard Elasticsearch, Logstash and Kibana for ease of debugging/logging.
+**        Logstash is not enabled to save resources.
+*    https://github.com/spujadas/elk-docker
+*    phusion/baseimage
+*    Elasticsearch, Logstash, Kibana 6.2.3
+*    image: mediakraken/mkelk
