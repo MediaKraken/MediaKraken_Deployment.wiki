@@ -1,0 +1,1 @@
+Install Docker CE on your OS of choice.  Instructions and downloads are [https://www.docker.com/community-edition].
