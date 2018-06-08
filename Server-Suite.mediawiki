@@ -1,4 +1,4 @@
-*Install Docker CE on your OS of choice.  Instructions and downloads are [https://www.docker.com/community-edition].
+*Install Docker CE on your OS of choice.  Instructions and downloads are located [https://www.docker.com/community-edition | here].
 == Linux ==
 *Download the tarball of scripts and place wherever you wish on your server. [https://github.com/MediaKraken/MediaKraken_Deployment/raw/master/docker/mediakraken.tar]
 *Untar the files
