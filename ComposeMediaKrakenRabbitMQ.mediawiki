@@ -1,0 +1,5 @@
+*    Messaging system that provides intercontainer communication without using Twisted.
+*    Also provides specific queues for each type of request.
+*    alpine:3.7
+**    RABBITMQ_VERSION 3.7.4
+*    image: mediakraken/mkrabbitmq
