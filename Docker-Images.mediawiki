@@ -7,6 +7,23 @@
 **image: mediakraken/mkbase37
 ***elasticsearch - ELK logging
 
+*ComposeMediaKrakenBaseFFMPEG - Base ffmpeg and ffprobe
+**Image that simply has ffmpeg and ffprobe for use by other containers.
+**alpine:3.7 as builder
+***ARG FDKAAC_VERSION=0.1.5
+***        ARG X264_VERSION=20180519-2245-stable
+***        ARG X265_VERSION=2.7
+***        ARG FFMPEG_VERSION="4.0"
+***        ARG OPENMPT_VERSION=0.2.8760-beta27
+**    image: mediakraken/mkbaseffmpeg
+
+*ComposeMediaKrakenBaseNodeFFMPEG - Base ffmpeg with NODE server
+**    Adds NODE to the base ffmpeg and ffprobe.
+***        NODE is used by castnow
+**    mediakraken/mkbaseffmpeg:latest
+***        NODE_VERSION 10.1.0
+**    image: mediakraken/mkbasenodeffmpeg
+
 == Retired ==
 *ComposeMediaKrakenBase34 - Base OS
 **Alpine 3.4
