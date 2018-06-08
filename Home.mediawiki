@@ -6,6 +6,8 @@ Client - This is provided in a few different versions. The normal fat client and
 *[[iOS]]<BR>
 *[[Linux]]<BR>
 *[[MacOS]]<BR>
+*[[Roku]]<BR>
+*[[Samsung TVs]]<BR>
 *[[Windows]]<BR>
 *HTPC Dedicated Client - Install on machine via USB stick. Installs minimal Linux OS and drivers.<BR>
 **[[x86/x64]]
@@ -27,3 +29,4 @@ Client Remote Control - Touchscreen remote control for the "thin" client.<BR>
 [[Jenkins]] - Helps with continuous delivery testing and development.<BR>
 [[Roku Brightscript]]<BR>
 [[Staging]] - Deploy to Docker Hub.<BR>
+[[Tizen]] - Samsung TV development.<BR>
