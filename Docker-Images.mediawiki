@@ -1,11 +1,5 @@
 == In use ==
-*ComposeMediaKrakenBase37 - Base OS
-**Alpine 3.7
-**Python 2.x
-**PIP
-**creates /mediakraken/
-**image: mediakraken/mkbase37
-***elasticsearch - ELK logging
+*[[ComposeMediaKrakenBase37]] - Base OS
 
 *ComposeMediaKrakenBaseFFMPEG - Base ffmpeg and ffprobe
 **Image that simply has ffmpeg and ffprobe for use by other containers.
