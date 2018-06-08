@@ -2,4 +2,14 @@
 == Linux ==
 *Download the [https://github.com/MediaKraken/MediaKraken_Deployment/raw/master/docker/mediakraken.tar tarball] of scripts and place wherever you wish on your server. 
 *Untar the files
+*Edit .env in editor of choice.
+**Set database connection (Can use built-in or standalone PostgreSQL)
+***Built-In (recommended)
+****Change DBPASS to preferred password. A bunch of random junk is good and secure.
+***Standalone server
+****Change DBHOST to preferred host.
+****Change DBDATABASE to preferred database name.
+****Change DBUSER to preferred user.
+****Change DBPASS to preferred password. A bunch of random junk is good and secure.
+*If mutiple IP's on host machine, set SWARMIP to preferred IP to bind to.
 *Run ./mediakraken_update.sh which will download all the latest Docker containers and starts the application suite.
