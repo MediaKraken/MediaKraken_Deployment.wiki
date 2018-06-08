@@ -1,0 +1,4 @@
+*    Container that runs the Mumble chat server
+*    alpine:3.6
+**    MUMBLE_VERSION=1.2.19
+*    image: mediakraken/mkmumble
