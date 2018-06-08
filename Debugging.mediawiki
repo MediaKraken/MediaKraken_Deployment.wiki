@@ -1,4 +1,4 @@
-MediaKraken uses ElasticSearch/LogStash/Kibana for most of it's debugging tracking.
+MediaKraken uses ElasticSearch/LogStash/Kibana for most of it's debugging tracking. PgAdmin4 and RabbitMQ web interfaces are also available.
 
 == Running/setup of mkelk ==
 *Must define some memory settings before running the container. Run the following commands on the HOST that will be running mkelk.
@@ -10,3 +10,9 @@ MediaKraken uses ElasticSearch/LogStash/Kibana for most of it's debugging tracki
 
 == Viewing debug data ==
 *Visit https://<i>hostip</i>:5601
+
+== Viewing database data ==
+*Visit https://<i>hostip</i>:12345
+
+== Viewing rabbitmq ==
+*visit https://<i>hostip</i>:15672
