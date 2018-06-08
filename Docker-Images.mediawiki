@@ -12,13 +12,6 @@
 == Retired ==
 *[[ComposeMediaKrakenBase34]] - Base OS
 *[[ComposeMediaKrakenBase34Py3]] - Base OS
-**Alpine 3.4
-**Python 3.x
-**PIP3
-**creates /mediakraken/
-**image: mediakraken/mkbase34py3
-***elasticsearch - ELK logging
-
 *[[ComposeMediaKrakenBase35]] - Base OS
 **Alpine 3.5
 **Python 2.x
