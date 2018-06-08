@@ -14,7 +14,7 @@ Client - This is provided in a few different version. The normal fat client and 
 Client Remote Control - Touchscreen remote control for the "thin" client.<BR>
 *[[Raspberry PI 2/3]]
 [[Server Suite]] - This runs the central server application in Docker.<BR>
-[[Load Balancing/Cluster/Swarm]] - Setup of multiple servers to handle larger transcoding loads.
+[[Load Balancing/Cluster/Swarm]] - OPTIONAL! Setup of multiple servers to handle larger transcoding loads.
 
 == Application Use ==
 [[HTPC/Client]] - Dedicated home theater<BR>
