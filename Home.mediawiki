@@ -1,9 +1,18 @@
-Welcome to the MediaKraken wiki!
+Welcome to the MediaKraken wiki!  To use this application one must be running Docker.  If you wish to have load balancing across multiple servers, simply setup Docker Swarm.
 
 == Installation ==
+[[HTPC Dedicated Client]] - Install on machine via USB stick. Installs minimal OS and drivers.<BR>
+Client<BR>
+*[[Android]]<BR>
+*[[iOS]]<BR>
+*[[Linux]]<BR>
+*[[Windows]]<BR>
+[[Server Suite]] - This runs the central server application in Docker.<BR>
 
 == Application Use ==
-[HTPC] - Dedicated home theater<BR>
-[Webserver] - Web interface to the server application
+[[HTPC/Client]] - Dedicated home theater<BR>
+[[Webserver]] - Web interface to the server application<BR>
 
 == Development ==
+[[Build]]<BR>
+[[Staging]]<BR>
