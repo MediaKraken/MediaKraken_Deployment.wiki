@@ -7,11 +7,7 @@
 *[[ComposeMediaKrakenRabbitMQ]] - Used for backend messaging for application suite
 *[[ComposeMediaKrakenRedis]] - Used for user/password in the webserver Flask application
 *[[dpage/pgadmin4]] - PGAdmin4 for PostgreSQL
-
-*portainer/portainer - Docker monitor
-**    Provides a webgui for monitoring of Docker and Docker Swarm.
-**    OPTIONAL
-**    https://hub.docker.com/r/portainer/portainer/
+*[[portainer/portainer]] - Docker monitor
 
 == Retired ==
 *ComposeMediaKrakenBase34 - Base OS
