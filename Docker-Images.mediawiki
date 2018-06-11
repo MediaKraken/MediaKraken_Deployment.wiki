@@ -19,6 +19,7 @@
 *[[ComposeMediaKrakenTeamspeak]] - Voice chat via Teamspeak (Optional)
 *[[ComposeMediaKrakenTransmission]] - Runs transmission daemon for torrent. (Optional)
 *[[ComposeMediaKrakenWebServer]] - Main web application
+*[[ComposeMediaKrakenWireshark]] - For network sniffing
 *[[dpage/pgadmin4]] - PGAdmin4 for PostgreSQL (Optional)
 *[[portainer/portainer]] - Docker monitor (Optional)
 
