@@ -1,0 +1,2 @@
+*    debian:stretch-slim
+*    install wireshark and xpra to make wirehsark available via websocket
