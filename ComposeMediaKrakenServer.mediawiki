@@ -9,6 +9,7 @@
 **        natsort
 **        passwordmeter - Password strength measuring.
 **        pika - Interface to RabbitMQ.  Will route client commands to slaves, etc received via Twisted.
+**        psutil - Used for pid list in cron subprogram.
 **        psycopg2 - PosgreSQL connection
 **        # pycrypto
 **        # pylzma
