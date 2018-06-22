@@ -1,6 +1,7 @@
  <ul style="color:white;">
-        <li><b>quart - Moved to Python3. Replaced Flask with Quart.</b>
-        <li><i>mkdev - redid internet speed test, improved chromecast playback, fixed Twitch
+        <li><b>quart - Replaced Flask with Quart.</b>
+        <li><u>py3 - Moved to Python3.</b>
+        <li>mkdev - redid internet speed test, improved chromecast playback, fixed Twitch
         playback, much improved search, misc fixes, Lightgallery 1.6.11, Nginx 1.14.0
         <li>castnow - improved Chromecast device discovery, PostgreSQL 10.4, FFMPEG 4.0
         <li>videojs - 6.8 and update other plugins, letter navigation start, alot of misc fixes
