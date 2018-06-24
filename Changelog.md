@@ -1,6 +1,7 @@
  <ul style="color:white;">
-        <li><b>quart - Replaced Flask with Quart.</b>
-        <li><i>py3 - Moved to Python3.</b>
+        <li><b>mkdev - Added base Sonos code.</b>
+        <li><i>quart - Replaced Flask with Quart.
+        <li>py3 - Moved to Python3.
         <li>mkdev - redid internet speed test, improved chromecast playback, fixed Twitch
         playback, much improved search, misc fixes, Lightgallery 1.6.11, Nginx 1.14.0
         <li>castnow - improved Chromecast device discovery, PostgreSQL 10.4, FFMPEG 4.0
