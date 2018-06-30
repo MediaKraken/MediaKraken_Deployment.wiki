@@ -5,6 +5,7 @@
 **        Babel - Internationalization Library used for proper commas and the like.
 **        backports.shutil-get-terminal-size==1.0.0
 **        beautifulsoup4
+**        boto - For backups atm till libcloud
 **        cssmin
 **        cython
 **        decorator==4.0.11
