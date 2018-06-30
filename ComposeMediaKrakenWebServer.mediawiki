@@ -10,6 +10,7 @@
 **        cython
 **        decorator==4.0.11
 **        docker - Interface to Docker and it's socket.  To get usage, HOST ip, port, etc.
+**        dropbox - For backups atm till libcloud
 **        enum34==1.1.6
 **        Flask - Micro web framework
 **        Flask-Assets - Library for managing the assets of your web application
