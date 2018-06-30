@@ -34,6 +34,7 @@
 **        ipython-genutils==0.2.0
 **        natsort - Helps sort lists “naturally". Used for seasons/episodes/etc.
 **        oauth2client==4.0.0
+**        onedrivesdk - For backups till libcloud
 **        packaging==16.8
 **        passwordmeter - Password strength measuring.
 **        pathlib2==2.2.1
