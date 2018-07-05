@@ -1,5 +1,5 @@
  <ul style="color:white;">
-        <li><b>mkdev - Base Apple TV code, alot of web fixes for paths</b>
+        <li><b>mkdev - Base Apple TV code, alot of web fixes for paths, FFMPEG/x264/x265 version bumps, fix up rabbit consumers</b>
         <li>mkdev - Added base Sonos code, DLNA FS read, DMS, base comic code, base PI camera code, owm code and images, new lirc wrapper, base Tidal code, container for Tvheadend
         <li><i>quart - Replaced Flask with Quart.
         <li>py3 - Moved to Python3.
