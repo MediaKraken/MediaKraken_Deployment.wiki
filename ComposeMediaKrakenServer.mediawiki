@@ -14,6 +14,7 @@
 **        # pycrypto
 **        # pylzma
 **        pyOpenSSL
+**        pysmb - CIFS file scan
 **        TODO python-ldap
 **        requests>=2.11.1
 **        service_identity
