@@ -17,3 +17,6 @@ MediaKraken uses ElasticSearch/LogStash/Kibana for most of it's debugging tracki
 
 == Viewing rabbitmq ==
 *visit https://<i>hostip</i>:15672
+
+== Viewing current indexes ==
+*curl -L <i>hostip</i>:9200/_cat/indices
