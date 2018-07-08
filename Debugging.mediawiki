@@ -9,7 +9,8 @@ MediaKraken uses ElasticSearch/LogStash/Kibana for most of it's debugging tracki
 **Debian Linux
 ***sysctl -w vm.max_map_count=262144
 === Viewing ELK data ===
-*curl -L <i>hostip</i>:9200/_cat/indices
+*Show indexs, record count and size on disk
+**curl -L <i>hostip</i>:9200/_cat/indices
 
 == Viewing debug data ==
 *Visit https://<i>hostip</i>:5601
