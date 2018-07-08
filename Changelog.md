@@ -1,7 +1,7 @@
  <ul style="color:white;">
-        <li><b>mkdev - Base Apple TV code, alot of web fixes for paths, FFMPEG/x264/x265 version bumps, fix up rabbit consumers, update node/yarn</b>
+        <li><b>mkdev - Base Apple TV code, alot of web fixes for paths, FFMPEG/x264/x265 version bumps, fix up rabbit consumers, update node/yarn, rabbit que fixes</b>
         <li>mkdev - Added base Sonos code, DLNA FS read, DMS, base comic code, base PI camera code, owm code and images, new lirc wrapper, base Tidal code, container for Tvheadend
-        <li><i>quart - Replaced Flask with Quart.
+        <li><i>quart - Replaced Flask with Quart. - Backed out changes!
         <li>py3 - Moved to Python3.
         <li>mkdev - redid internet speed test, improved chromecast playback, fixed Twitch
         playback, much improved search, misc fixes, Lightgallery 1.6.11, Nginx 1.14.0
