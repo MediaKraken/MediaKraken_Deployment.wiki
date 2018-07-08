@@ -8,6 +8,8 @@ MediaKraken uses ElasticSearch/LogStash/Kibana for most of it's debugging tracki
 ***sysctl -w vm.max_map_count=262144
 **Debian Linux
 ***sysctl -w vm.max_map_count=262144
+=== Viewing ELK data ==
+*curl -L <i>hostip</i>:9200/_cat/indices
 
 == Viewing debug data ==
 *Visit https://<i>hostip</i>:5601
@@ -17,6 +19,3 @@ MediaKraken uses ElasticSearch/LogStash/Kibana for most of it's debugging tracki
 
 == Viewing rabbitmq ==
 *visit https://<i>hostip</i>:15672
-
-== Viewing current indexes ==
-*curl -L <i>hostip</i>:9200/_cat/indices
