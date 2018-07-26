@@ -14,6 +14,8 @@
 *If mutiple IP's on host machine, set SWARMIP to preferred IP to bind to.
 *TODO! change yaml for paths
 *Continue via installed OS of choice below.
+*If you want the clients to report the country they are in
+**Unblock geoip-db.com (pi-hole has it blocked)
 
 == Linux ==
 *Run ./mediakraken_update.sh which will download all the latest Docker containers and will then start the application suite.
