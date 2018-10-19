@@ -1,6 +1,7 @@
  <ul style="color:white;">
-        <li><b>playback - alot of fixes, mv and music search code, Postgresql 10.5</b>
-        <li><i>webplay - Alot of fixes, Roku bif generation
+        <li><b>metadataformat - Sonos discovery, new metadata layout, new debugging containers, sql dump fixes, more Proxmox interfacing, pdf to speech, text to speech, Chromecast image, initial Dirble interface, Twitch record user, web comic base, Packtpub base, isbn support, Manami fetch and process xml, Pornhub api and fetch, HD44780 support, pi 16x2 LCD support, upnp base code, ebook code, Docker volume cleanup, Python3 osrandom fix, readd sigterms, Bootstrap 4.1.3, NGinx fix for serving static content, updated blacklist for ssl proxy, Fix NGinx logging locations, put Twisted reactor in dedicated containter, fixup Phillips Hue config files, better Phillips Hue control, layouts now in Pencil, fix some coalesce reads in tv shows metadata, fix 30 char limit for Docker names, shlex for little bobby tables, misc bug fixes</b>
+        <li><i>playback - alot of fixes, mv and music search code, Postgresql 10.5
+        <li>webplay - Alot of fixes, Roku bif generation
         <li>alpine38 - Upgrade most images to Alpine 3.8
         <li>mkdev - Base Apple TV code, alot of web fixes for paths, FFMPEG/x264/x265 version bumps, fix up rabbit consumers, update node/yarn, rabbit que fixes
         <li>mkdev - Added base Sonos code, DLNA FS read, DMS, base comic code, base PI camera code, owm code and images, new lirc wrapper, base Tidal code, container for Tvheadend
