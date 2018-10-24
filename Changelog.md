@@ -1,5 +1,5 @@
  <ul style="color:white;">
-        <li><b>dev - base inotify, mount containers read only when possible, dlna discovery and some playback, lots of bug fixes, Nginx 1.15.5</b>
+        <li><b>dev - base inotify, mount containers read only when possible, dlna discovery and some playback, lots of bug fixes, Nginx 1.15.5, x265 2.9, x264 20181023</b>
         <li><i>metadataformat - Sonos discovery, new metadata layout, new debugging containers, sql dump fixes, more Proxmox interfacing, pdf to speech, text to speech, Chromecast image, initial Dirble interface, Twitch record user, web comic base, Packtpub base, isbn support, Manami fetch and process xml, Pornhub api and fetch, HD44780 support, pi 16x2 LCD support, upnp base code, ebook code, Docker volume cleanup, Python3 osrandom fix, readd sigterms, Bootstrap 4.1.3, NGinx fix for serving static content, updated blacklist for ssl proxy, Fix NGinx logging locations, put Twisted reactor in dedicated containter, fixup Phillips Hue config files, better Phillips Hue control, layouts now in Pencil, fix some coalesce reads in tv shows metadata, fix 30 char limit for Docker names, shlex for little bobby tables, misc bug fixes
         <li>playback - alot of fixes, mv and music search code, Postgresql 10.5
         <li>webplay - Alot of fixes, Roku bif generation
