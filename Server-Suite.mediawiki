@@ -1,4 +1,4 @@
-*Install Docker CE on your OS of choice.  Instructions and downloads are located [https://www.docker.com/community-edition here].
+*Install Docker v18.03+ on your OS of choice.  Instructions and downloads are located [https://www.docker.com/community-edition here].
 *Download the [https://github.com/MediaKraken/MediaKraken_Deployment/raw/master/docker/mediakraken.tar tarball] of scripts and place wherever you wish on your server. 
 *Untar the files
 *Edit .env in editor of choice.
