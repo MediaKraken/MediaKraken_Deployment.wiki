@@ -12,7 +12,6 @@
 ****Change DBUSER to preferred user.
 ****Change DBPASS to preferred password. A bunch of random junk is good and secure.
 *If mutiple IP's on host machine, set SWARMIP to preferred IP to bind to.
-*TODO! change yaml for paths
 *Continue via installed OS of choice below.
 *If you want the clients to report the country they are in
 **Unblock geoip-db.com (pi-hole has it blocked)
