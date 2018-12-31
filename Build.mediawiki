@@ -1,6 +1,8 @@
 == Linux ==
 *Clone https://github.com/MediaKraken/castpy
 *Clone https://github.com/MediaKraken/MediaKraken_Deployment
+*Copy cuda_10.0.130_410.48_linux.run to MediaKraken_Deployment\docker\alpine\ComposeMediaKrakenBaseFFMPEGUbuntu\cuda
+*Copy NVIDIA-Linux-x86_64-415.245.run to MediaKraken_Deployment\docker\alpine\ComposeMediaKrakenBaseFFMPEGUbuntu\driver
 *enter MediaKraken_Deployment/jenkins_scripts directory
 *Following will fetch latest code from GitHub and build all images used in MediaKraken.
 **./build_update.sh
