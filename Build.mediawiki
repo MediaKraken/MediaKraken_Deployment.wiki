@@ -1,4 +1,6 @@
 == Linux ==
+*Clone https://github.com/MediaKraken/castpy
+*Clone https://github.com/MediaKraken/MediaKraken_Deployment
 *enter MediaKraken_Deployment/jenkins_scripts directory
 *Following will fetch latest code from GitHub and build all images used in MediaKraken.
 **./build_update.sh
