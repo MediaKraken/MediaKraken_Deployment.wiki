@@ -1,5 +1,5 @@
  <ul style="color:white;">
-        <li><b>dev - </b>
+        <li><b>dev - upgrade pgbouncer to 1.9.0</b>
         <li><i>dev (2019/07/06) - NodeJS upgrade, ELK upgrade to 7.2.0, pypy upgrade, pgadmin upgrade, split Pika from reactor, proxy build option, Alpine 3.10 base image, remove flask-pika, alot of Cron fixes, misc bug fixes, PostgreSQL 11.4, RabbitMQ 3.7.15, numeric formatting via Flask-Pagination fork, grab latest libretro cores, improved ssl security for webapp, security lint/test/etc stack
         <li>dev (2019/06/17) - device scan, py3 fixes, remove jquery UI, fontawesome 5.6.1 and glyphicons, vdpau and vaapi compiled into FFMPEG, x264 20181217, basic Crestron discovery, http2 from Nginx, PostgreSQL 11.2, Bootstrap 4.3.1, FFMPEG 4.1.3, x265 3.0, x264 20190312, Nginx 1.15.9, Videojs 7.4.1, Alpine 3.9 base added, remove OpenSMTP, added some adult lookup and Pornhub search, DosBox via web, RetroArch via web
         <li>dev (2018/11/25) - base inotify, mount containers read only when possible, dlna discovery and some playback, lots of bug fixes, Nginx 1.15.6, x265 2.9, x264 20181023, RabbitMQ 3.7.8, Redis 4.0.11, FFMPEG 4.1, PostgreSQL 11.1, MusicBrainz 2018-08-14, videojs 7.3, Jquery UI 1.12.1
