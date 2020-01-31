@@ -1,5 +1,5 @@
  <ul style="color:white;">
-        <li><b>dev - minor fixes, redo of how media classes work to shrink db and number of db calls, media match cleanup reducing calls, Alpine 1.11.3 base image, FFmpeg 4.2.1, pgbouncer 1.12.0, swarm bouncer fix</b>
+        <li><b>dev - minor fixes, redo of how media classes work to shrink db and number of db calls, media match cleanup reducing calls, Alpine 1.11.3 base image, FFmpeg 4.2.1, pgbouncer 1.12.0, swarm bouncer fix, Postgresql 11.6</b>
         <li><i>dev (2019/08/21) - haproxy before pgbouncer for load balancing, set session for pgbouncer, Twisted 19.7.0, Docker Swarm implementation, Postgresql 11.5, bug fixes
         <li>dev (2019/07/28) - upgrade pgbouncer, move to debian 11.4 Postgresql release, move to static volumes
         <li>dev (2019/07/06) - NodeJS upgrade, ELK upgrade to 7.2.0, pypy upgrade, pgadmin upgrade, split Pika from reactor, proxy build option, Alpine 3.10 base image, remove flask-pika, alot of Cron fixes, misc bug fixes, PostgreSQL 11.4, RabbitMQ 3.7.15, numeric formatting via Flask-Pagination fork, grab latest libretro cores, improved ssl security for webapp, security lint/test/etc stack
